@@ -19,7 +19,7 @@ Apresento cada projeto com o problema que ele resolve, as decisões de implement
 
 | Projeto | O que você encontra |
 |---|---|
-| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D.** Carrossel interativo de seis sabores e montagem de packs em uma loja demonstrativa. |
+| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao). |
 | [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. |
 | [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site de cliente.** Site responsivo com modalidades, planos, horários e localização da academia. |
 | [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. |
