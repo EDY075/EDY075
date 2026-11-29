@@ -20,7 +20,7 @@ Apresento cada projeto com o problema que ele resolve, as decisões de implement
 | Projeto | O que você encontra |
 |---|---|
 | [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao). |
-| [Colmeia Office](https://github.com/EDY075/openbot-colmeia) | **Automação com agentes de IA.** Escritório 3D com fluxo de aprovação e acompanhamento de custos. [Abrir demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1). |
+| [Colmeia Office](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/colmeia-office) | **Automação com agentes de IA.** Escritório 3D com fluxo de aprovação e acompanhamento de custos. [Abrir demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1) · [Ver código](https://github.com/EDY075/openbot-colmeia). |
 | [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. |
 | [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site de cliente.** Site responsivo com modalidades, planos, horários e localização da academia. |
 | [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. |
