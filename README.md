@@ -9,7 +9,7 @@
 
 **Suporte de TI · Cibersegurança · Automação · Desenvolvimento**
 
-Desenvolvo soluções para resolver problemas de TI, organizar operações e apoiar decisões de segurança. Compartilho projetos, estudos e documentação em suporte, SOC / Blue Team, automação e análise de dados.
+Desenvolvo aplicações web e automações para operações de TI. Compartilho projetos e documentação em cibersegurança defensiva, suporte e análise de dados.
 
 Apresento cada projeto com o problema que ele resolve, as decisões de implementação, as evidências de validação e os limites atuais.
 
@@ -20,6 +20,7 @@ Apresento cada projeto com o problema que ele resolve, as decisões de implement
 | Projeto | O que você encontra |
 |---|---|
 | [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao). |
+| [Colmeia Office](https://github.com/EDY075/openbot-colmeia) | **Automação com agentes de IA.** Escritório 3D com fluxo de aprovação e acompanhamento de custos. [Abrir demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1). |
 | [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. |
 | [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site de cliente.** Site responsivo com modalidades, planos, horários e localização da academia. |
 | [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. |
