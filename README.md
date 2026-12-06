@@ -19,13 +19,16 @@ Apresento cada projeto com o problema que ele resolve, as decisões de implement
 
 | Projeto | O que você encontra |
 |---|---|
-| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao). |
+| [EDY AppSec Workbench](https://github.com/EDY075/edy-appsec-workbench) | **Monitoramento AppSec e NOC em tempo real.** Telemetria serverless (Cloudflare Workers + KV), auditoria 6/6 de cabeçalhos HTTP e score da frota ao vivo. [Abrir painel demonstrativo](https://edy-appsec-workbench.edy-scanurl-family-worker.workers.dev/). |
+| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao) · [Ver código](https://github.com/EDY075/edy-energy). |
 | [Colmeia Office](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/colmeia-office) | **Automação com agentes de IA.** Escritório 3D com fluxo de aprovação e acompanhamento de custos. [Abrir demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1) · [Ver código](https://github.com/EDY075/openbot-colmeia). |
-| [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. |
+| [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. [Abrir documentário](https://edy-war-room.edy-scanurl-family-worker.workers.dev/) · [Ver código](https://github.com/EDY075/WAR_ROOM). |
+| [EDY-VERDICT](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-verdict) | **Triagem forense e malware analysis local.** Orquestrador desktop em Rust/Tauri com motores estáticos, YARA e trilha de evidências offline. [Ver código](https://github.com/EDY075/EDY-VERDICT). |
+| [EDY HelpDesk](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-helpdesk) | **Operação de suporte e chamados.** Fila com SLA, base de conhecimento, diagnóstico guiado e trilha de auditoria. [Ver código](https://github.com/EDY075/EDY-HelpDesk). |
 | [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site de cliente.** Site responsivo com modalidades, planos, horários e localização da academia. |
-| [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. |
-| [Raquel Web](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/raquel-web) | **Aplicativo de cliente.** Acompanhamento e prescrição de treinos, com demonstração pública usando dados fictícios. |
-| [EDY SOC Analytics](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-soc-analytics) | **Segurança defensiva.** Análise de incidentes em Power BI com dados sintéticos, DAX e MITRE ATT&CK. |
+| [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. [Ver código](https://github.com/EDY075/EDY-CRM). |
+| [Raquel Web](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/raquel-web) | **Aplicativo SaaS white-label.** Prescrição semanal ilustrada, assistente com voz, portais por perfil e demonstração sintética. |
+| [EDY SOC Analytics](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-soc-analytics) | **Segurança defensiva.** Análise de incidentes em Power BI com dados sintéticos, DAX e MITRE ATT&CK. [Ver código](https://github.com/EDY075/EDY-SOC-Analytics). |
 
 [Explore os cases no portfólio](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work) · [Veja todos os repositórios públicos](https://github.com/EDY075?tab=repositories)
 
@@ -44,14 +47,14 @@ https://github.com/user-attachments/assets/1fc9c38b-bd1a-459b-9132-b32942207dcd
 
 ## Tecnologias
 
-**Python · TypeScript · JavaScript · Rust · React · FastAPI · Node.js · SQLite · Power BI · DAX · Git · Docker · Windows · Linux**
+**Python · TypeScript · JavaScript · Rust · React · FastAPI · Node.js · Cloudflare Workers · PostgreSQL · SQLite · Playwright · Power BI · DAX · Git · Docker · Windows · Linux**
 
 <details>
 <summary>Como essas tecnologias aparecem nos projetos</summary>
 
-- **Interfaces:** React, Vite e Streamlit.
-- **Backend e dados locais:** FastAPI, Node.js, Express e SQLite.
-- **Pesquisa de segurança:** Nuclei, BBOT, Recon-ng e fluxos OSINT autorizados.
+- **Interfaces e borda (Edge):** React, Vite, Tauri, Streamlit e Cloudflare Workers + KV.
+- **Backend e persistência:** FastAPI, Node.js, Express, PostgreSQL e SQLite.
+- **Qualidade e segurança:** Pytest, Playwright, auditoria de cabeçalhos HTTP, Nuclei, BBOT, Recon-ng e fluxos OSINT autorizados.
 - **Análise de dados:** Power BI, DAX e TMDL.
 - **Ambientes e ferramentas:** Windows, Linux, Git e Docker.
 
