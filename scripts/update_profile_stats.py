@@ -189,7 +189,11 @@ def main():
     headline = re.search(r'([\d,]+)\s+contributions\s+in the last year', html)
     data = summarize(days)
     bounds = [re.search(r'data-' + edge + r'="(\d{4}-\d{2}-\d{2}) ', html) for edge in ('from', 'to')]
-    if not all(bounds) or [m[1] for m in bounds] != [data['range']['start'], data['range']['end']]:
+    if (
+        not all(bounds)
+        or bounds[1][1] != data['range']['end']
+        or not 0 <= (date.fromisoformat(data['range']['start']) - date.fromisoformat(bounds[0][1])).days <= 7
+    ):
         raise ValueError('Calendar dates disagree with the declared period')
     if not headline or int(headline[1].replace(',', '')) != data['total_contributions']:
         raise ValueError('Contribution total disagrees with the calendar header')
