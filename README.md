@@ -7,11 +7,11 @@
 
 # Edmilson Gomes
 
-**Suporte de TI · Cibersegurança · Automação · Desenvolvimento**
+**Desenvolvimento Full Stack · Engenharia de IA · Automação · Cibersegurança defensiva**
 
-Desenvolvo aplicações web e automações para operações de TI. Compartilho projetos e documentação em cibersegurança defensiva, suporte e análise de dados.
+Crio aplicações web e automações com Python, TypeScript e React, da interface à API. No Colmeia Office, desenvolvi um escritório 3D para acompanhar o trabalho de agentes de IA, revisar entregas e controlar custos. No EDY Energy, conectei uma vitrine 3D ao painel de pedidos e estoque de uma loja demonstrativa.
 
-Apresento cada projeto com o problema que ele resolve, as decisões de implementação, as evidências de validação e os limites atuais.
+Também desenvolvo ferramentas de segurança defensiva, suporte de TI e análise de dados. Nos projetos abaixo, mostro o problema, as decisões técnicas, os testes e os limites de cada solução.
 
 **[Conheça meu portfólio](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/)** · [LinkedIn](https://www.linkedin.com/in/edmilsongomes21/) · [Contato](mailto:edmilsongsousa20@gmail.com)
 
@@ -19,16 +19,16 @@ Apresento cada projeto com o problema que ele resolve, as decisões de implement
 
 | Projeto | O que você encontra |
 |---|---|
-| [EDY AppSec Workbench](https://github.com/EDY075/edy-appsec-workbench) | **Monitoramento AppSec e NOC em tempo real.** Telemetria serverless (Cloudflare Workers + KV), auditoria 6/6 de cabeçalhos HTTP e score da frota ao vivo. [Abrir painel demonstrativo](https://edy-appsec-workbench.edy-scanurl-family-worker.workers.dev/). |
-| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Packs, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao) · [Ver código](https://github.com/EDY075/edy-energy). |
 | [Colmeia Office](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/colmeia-office) | **Automação com agentes de IA.** Escritório 3D com fluxo de aprovação e acompanhamento de custos. [Abrir demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1) · [Ver código](https://github.com/EDY075/openbot-colmeia). |
-| [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. [Abrir documentário](https://edy-war-room.edy-scanurl-family-worker.workers.dev/) · [Ver código](https://github.com/EDY075/WAR_ROOM). |
-| [EDY-VERDICT](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-verdict) | **Triagem forense e malware analysis local.** Orquestrador desktop em Rust/Tauri com motores estáticos, YARA e trilha de evidências offline. [Ver código](https://github.com/EDY075/EDY-VERDICT). |
+| [EDY Energy](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) | **Vitrine 3D e operação de loja.** Montagem de kits, pagamento simulado, pedidos, estoque e lançamento de sabores. [Abrir painel demonstrativo](https://edy-energy.edy-scanurl-family-worker.workers.dev/operacao) · [Ver código](https://github.com/EDY075/edy-energy). |
+| [EDY AppSec Workbench](https://github.com/EDY075/edy-appsec-workbench) | **Monitoramento de aplicações em tempo real.** Telemetria com Cloudflare Workers e KV, auditoria de seis cabeçalhos HTTP e pontuação por aplicação. [Abrir painel demonstrativo](https://edy-appsec-workbench.edy-scanurl-family-worker.workers.dev/). |
 | [EDY HelpDesk](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-helpdesk) | **Operação de suporte e chamados.** Fila com SLA, base de conhecimento, diagnóstico guiado e trilha de auditoria. [Ver código](https://github.com/EDY075/EDY-HelpDesk). |
-| [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site de cliente.** Site responsivo com modalidades, planos, horários e localização da academia. |
-| [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. [Ver código](https://github.com/EDY075/EDY-CRM). |
-| [Raquel Web](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/raquel-web) | **Aplicativo SaaS white-label.** Prescrição semanal ilustrada, assistente com voz, portais por perfil e demonstração sintética. |
+| [EDY-VERDICT](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-verdict) | **Triagem forense e análise local de malware.** Orquestrador desktop em Rust/Tauri com motores estáticos, YARA e trilha de evidências offline. [Ver código](https://github.com/EDY075/EDY-VERDICT). |
 | [EDY SOC Analytics](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-soc-analytics) | **Segurança defensiva.** Análise de incidentes em Power BI com dados sintéticos, DAX e MITRE ATT&CK. [Ver código](https://github.com/EDY075/EDY-SOC-Analytics). |
+| [EDY CRM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-crm) | **Automação.** Fluxo local de pesquisa, propostas visuais e prévias versionadas. [Ver código](https://github.com/EDY075/EDY-CRM). |
+| [CR Fitness](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/cr-fitness) | **Site responsivo para uma academia.** Modalidades, planos, horários e localização da CR Fitness. |
+| [Raquel Web](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/raquel-web) | **Aplicativo de treinos com marca personalizada.** Prescrição semanal ilustrada, assistente com voz, portais por perfil e demonstração com dados fictícios. |
+| [WAR ROOM](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/war-room) | **Documentário interativo.** 17 dossiês sobre incidentes cibernéticos, com mapas, fontes e narração. [Abrir documentário](https://edy-war-room.edy-scanurl-family-worker.workers.dev/) · [Ver código](https://github.com/EDY075/WAR_ROOM). |
 
 [Explore os cases no portfólio](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work) · [Veja todos os repositórios públicos](https://github.com/EDY075?tab=repositories)
 
@@ -40,10 +40,11 @@ https://github.com/user-attachments/assets/1fc9c38b-bd1a-459b-9132-b32942207dcd
 
 ## Áreas de atuação
 
-- **Suporte e operações:** diagnóstico de hardware e software, atendimento ao usuário, endpoints Windows e documentação técnica.
-- **Cibersegurança:** análise de eventos, investigação defensiva, Threat Intelligence e pesquisa em fontes abertas.
-- **Desenvolvimento e automação:** interfaces, APIs e integração de fluxos de trabalho, priorizando execução e armazenamento locais.
-- **Dados e análise:** dashboards, Power BI, modelagem de dados e relatórios para apoiar decisões.
+- **Desenvolvimento Full Stack** — Interfaces React, APIs em Python e Node.js e armazenamento local quando o projeto exige.
+- **IA e automação** — Coordenação de agentes de IA, aprovação de entregas e acompanhamento de custos.
+- **Cibersegurança defensiva** — Análise de eventos, investigação, inteligência de ameaças e pesquisa em fontes abertas.
+- **Suporte e operações** — Diagnóstico de hardware e software, atendimento ao usuário, estações Windows e documentação técnica.
+- **Análise de dados** — Painéis no Power BI, modelagem e relatórios para apoiar decisões.
 
 ## Tecnologias
 
@@ -62,6 +63,6 @@ https://github.com/user-attachments/assets/1fc9c38b-bd1a-459b-9132-b32942207dcd
 
 ## Vamos conversar
 
-Aberto a conexões profissionais, oportunidades e projetos em TI, segurança e automação.
+Tenho interesse em oportunidades e projetos de desenvolvimento Full Stack, engenharia de IA, automação e segurança defensiva.
 
 [Enviar e-mail](mailto:edmilsongsousa20@gmail.com) · [Conectar no LinkedIn](https://www.linkedin.com/in/edmilsongomes21/) · [Visitar o portfólio](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/)
