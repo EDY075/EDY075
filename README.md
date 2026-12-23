@@ -1,13 +1,31 @@
+# Edmilson Gomes
+
+**Desenvolvimento Full Stack · Engenharia de IA · Automação · Cibersegurança defensiva**
+
+## Cases em destaque
+
+### Colmeia Office
+
+- **Meu papel** — desenvolvi o escritório 3D para acompanhar equipes de agentes de IA, revisar entregas e acompanhar custos.
+- **Resultado demonstrado** — a demo mostra equipes fictícias, uma demanda passando por aprovação e um painel de custos.
+- **Testes** — 24 passaram na suíte local, incluindo aprovação de entregas e troca de conta no roteador ao atingir limites. Um cenário ponta a ponta ficou fora dessa execução.
+
+[Ver case](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/colmeia-office) · [Demonstração](https://openbot-colmeia.edy-scanurl-family-worker.workers.dev/?demo=1) · [Código e testes](https://github.com/EDY075/openbot-colmeia#testes-automatizados)
+
+### EDY Energy
+
+- **Meu papel** — construí a vitrine 3D e a conectei ao painel de pedidos e estoque.
+- **Resultado demonstrado** — a loja monta packs, simula pagamentos e atualiza o estoque. O cancelamento devolve os itens ao saldo.
+- **Testes documentados** — compra por toque no Chromium, estoque insuficiente, cancelamento e isolamento de sessões.
+
+[Ver case](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/work/edy-energy) · [Demonstração](https://edy-energy.edy-scanurl-family-worker.workers.dev/) · [Código e verificações](https://github.com/EDY075/edy-energy#verificação-da-demonstração)
+
 [![Portfólio 2.0 de Edmilson Gomes · Suporte de TI, Segurança, Desenvolvimento e Automação](assets/edy-gomes-portfolio-v2.jpg)](https://edy-gomes-portfolio-v2.edy-scanurl-family-worker.workers.dev/)
 
 <p align="center">
   <img src="assets/edmilson-gomes-binary-portrait-cursor-once.gif" width="400" alt="Retrato de Edmilson Gomes formado por caracteres binários, desenhado pelo cursor uma única vez." />
   <img src="assets/github-activity-animated.svg" width="400" alt="Atividade de EDY075 no GitHub: sequências, contribuições, dias ativos, melhor dia, média por dia ativo e gráfico mensal. Dados do calendário público atualizados diariamente." />
 </p>
-
-# Edmilson Gomes
-
-**Desenvolvimento Full Stack · Engenharia de IA · Automação · Cibersegurança defensiva**
 
 Crio aplicações web e automações com Python, TypeScript e React, da interface à API. No Colmeia Office, desenvolvi um escritório 3D para acompanhar o trabalho de agentes de IA, revisar entregas e controlar custos. No EDY Energy, conectei uma vitrine 3D ao painel de pedidos e estoque de uma loja demonstrativa.
 
