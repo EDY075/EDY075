@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
 <title id="title">Atividade de EDY075 no GitHub</title>
-<desc id="desc">Calendário público do GitHub: Sequência atual: 5 dias seguidos; Maior sequência: 6 dias no período; Contribuições: 851 no período abaixo; Dias com atividade: 48 de 368 dias; Melhor dia: 171 04/12/2026; Média / dia ativo: 17,7 contribuições. Período 21/12/2025 a 23/12/2026. Gráfico mensal de seis meses; mês atual parcial.</desc>
+<desc id="desc">Calendário público do GitHub: Sequência atual: 6 dias seguidos; Maior sequência: 6 dias no período; Contribuições: 857 no período abaixo; Dias com atividade: 49 de 369 dias; Melhor dia: 171 04/12/2026; Média / dia ativo: 17,5 contribuições. Período 21/12/2025 a 24/12/2026. Gráfico mensal de seis meses; mês atual parcial.</desc>
 <style>text{font-family:Consolas,monospace}.stage{animation:appear .55s cubic-bezier(.22,1,.36,1) both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.counter-frame{opacity:0;animation:counterframe .075s steps(1,end)}@keyframes counterframe{from{opacity:1}to{opacity:0}}.final-number{animation:finalvalue 1.2s steps(1,end) both}@keyframes finalvalue{from{opacity:0}to{opacity:1}}.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .95s cubic-bezier(.22,1,.36,1) both}@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.stage,.bar,.final-number{animation:none!important}.counter-frame{display:none}}</style>
 <rect x="1" y="1" width="798" height="798" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <g class="stage" style="animation-delay:.7s">
@@ -14,20 +14,20 @@
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.050s">0</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.125s">1</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.200s">2</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.275s">2</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.275s">3</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.350s">3</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.425s">3</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.500s">4</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.575s">4</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.650s">4</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.425s">4</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.500s">5</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.575s">5</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.650s">5</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.725s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.800s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.875s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.950s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.025s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.100s">5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.175s">5</text>
-<text class="final-number" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.05s">5</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.800s">6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.875s">6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.950s">6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.025s">6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.100s">6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:2.175s">6</text>
+<text class="final-number" x="44" y="186" fill="#39d353" font-size="58" font-weight="700" style="animation-delay:1.05s">6</text>
 </g>
 <g class="stage" style="animation-delay:1.45s">
 <rect x="408" y="96" width="368" height="137" rx="8" fill="#161b22" stroke="#30363d"/>
@@ -56,44 +56,44 @@
 <text x="44" y="280" fill="#aab3be" font-size="27">Contribuições</text>
 <text x="44" y="367" fill="#aab3be" font-size="23">no período abaixo</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.550s">0</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.625s">150</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.700s">281</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.775s">395</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.850s">492</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.925s">574</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.000s">643</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.075s">700</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.150s">745</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.225s">780</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.300s">806</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.375s">825</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.450s">838</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.525s">845</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.600s">849</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.675s">851</text>
-<text class="final-number" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.55s">851</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.625s">151</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.700s">283</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.775s">397</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.850s">495</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.925s">579</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.000s">648</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.075s">704</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.150s">750</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.225s">785</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.300s">812</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.375s">831</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.450s">844</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.525s">851</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.600s">855</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.675s">857</text>
+<text class="final-number" x="44" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:2.55s">857</text>
 </g>
 <g class="stage" style="animation-delay:2.95s">
 <rect x="408" y="247" width="368" height="137" rx="8" fill="#161b22" stroke="#30363d"/>
 <text x="428" y="280" fill="#aab3be" font-size="27">Dias com atividade</text>
-<text x="428" y="367" fill="#aab3be" font-size="23">de 368 dias</text>
+<text x="428" y="367" fill="#aab3be" font-size="23">de 369 dias</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.300s">0</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.375s">8</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.375s">9</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.450s">16</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.525s">22</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.525s">23</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.600s">28</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.675s">32</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.750s">36</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.825s">39</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.900s">42</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.975s">44</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.050s">45</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.125s">47</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.200s">47</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.275s">48</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.350s">48</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.425s">48</text>
-<text class="final-number" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.30s">48</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.675s">33</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.750s">37</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.825s">40</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.900s">43</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.975s">45</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.050s">46</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.125s">48</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.200s">48</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.275s">49</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.350s">49</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.425s">49</text>
+<text class="final-number" x="428" y="337" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:3.30s">49</text>
 </g>
 <g class="stage" style="animation-delay:3.70s">
 <rect x="24" y="398" width="368" height="137" rx="8" fill="#161b22" stroke="#30363d"/>
@@ -124,51 +124,51 @@
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.800s">0,0</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.875s">3,1</text>
 <text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.950s">5,8</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.025s">8,2</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.100s">10,2</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.175s">11,9</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.250s">13,4</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.325s">14,5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.400s">15,5</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.475s">16,2</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.550s">16,8</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.625s">17,2</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.700s">17,4</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.775s">17,6</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.850s">17,7</text>
-<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.925s">17,7</text>
-<text class="final-number" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.80s">17,7</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.025s">8,1</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.100s">10,1</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.175s">11,8</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.250s">13,2</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.325s">14,4</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.400s">15,3</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.475s">16,0</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.550s">16,6</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.625s">17,0</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.700s">17,2</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.775s">17,4</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.850s">17,5</text>
+<text class="counter-frame" opacity="0" aria-hidden="true" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:5.925s">17,5</text>
+<text class="final-number" x="428" y="488" fill="#e6edf3" font-size="58" font-weight="700" style="animation-delay:4.80s">17,5</text>
 </g>
 <g class="stage" style="animation-delay:5.9s"><text x="28" y="580" fill="#e6edf3" font-size="25">Contribuições por mês</text></g>
-<rect class="bar" x="43" y="701.2" width="77" height="8.8" rx="3" fill="#26a641" style="animation-delay:6.10s"><title>2026-07: 36 contribuições</title></rect>
+<rect class="bar" x="43" y="701.4" width="77" height="8.6" rx="3" fill="#26a641" style="animation-delay:6.10s"><title>2026-07: 36 contribuições</title></rect>
 <g class="stage" style="animation-delay:6.10s">
-<text x="81.5" y="691.2" text-anchor="middle" fill="#e6edf3" font-size="21">36</text>
+<text x="81.5" y="691.4" text-anchor="middle" fill="#e6edf3" font-size="21">36</text>
 <text x="81.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">jul</text>
 </g>
-<rect class="bar" x="166" y="652.2" width="77" height="57.8" rx="3" fill="#26a641" style="animation-delay:6.37s"><title>2026-08: 237 contribuições</title></rect>
+<rect class="bar" x="166" y="653.1" width="77" height="56.9" rx="3" fill="#26a641" style="animation-delay:6.37s"><title>2026-08: 237 contribuições</title></rect>
 <g class="stage" style="animation-delay:6.37s">
-<text x="204.5" y="642.2" text-anchor="middle" fill="#e6edf3" font-size="21">237</text>
+<text x="204.5" y="643.1" text-anchor="middle" fill="#e6edf3" font-size="21">237</text>
 <text x="204.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">ago</text>
 </g>
-<rect class="bar" x="289" y="692.9" width="77" height="17.1" rx="3" fill="#26a641" style="animation-delay:6.64s"><title>2026-09: 70 contribuições</title></rect>
+<rect class="bar" x="289" y="693.2" width="77" height="16.8" rx="3" fill="#26a641" style="animation-delay:6.64s"><title>2026-09: 70 contribuições</title></rect>
 <g class="stage" style="animation-delay:6.64s">
-<text x="327.5" y="682.9" text-anchor="middle" fill="#e6edf3" font-size="21">70</text>
+<text x="327.5" y="683.2" text-anchor="middle" fill="#e6edf3" font-size="21">70</text>
 <text x="327.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">set</text>
 </g>
-<rect class="bar" x="412" y="692.0" width="77" height="18.0" rx="3" fill="#26a641" style="animation-delay:6.91s"><title>2026-10: 74 contribuições</title></rect>
+<rect class="bar" x="412" y="692.2" width="77" height="17.8" rx="3" fill="#26a641" style="animation-delay:6.91s"><title>2026-10: 74 contribuições</title></rect>
 <g class="stage" style="animation-delay:6.91s">
-<text x="450.5" y="682.0" text-anchor="middle" fill="#e6edf3" font-size="21">74</text>
+<text x="450.5" y="682.2" text-anchor="middle" fill="#e6edf3" font-size="21">74</text>
 <text x="450.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">out</text>
 </g>
-<rect class="bar" x="535" y="702.4" width="77" height="7.6" rx="3" fill="#26a641" style="animation-delay:7.18s"><title>2026-11: 31 contribuições</title></rect>
+<rect class="bar" x="535" y="702.6" width="77" height="7.4" rx="3" fill="#26a641" style="animation-delay:7.18s"><title>2026-11: 31 contribuições</title></rect>
 <g class="stage" style="animation-delay:7.18s">
-<text x="573.5" y="692.4" text-anchor="middle" fill="#e6edf3" font-size="21">31</text>
+<text x="573.5" y="692.6" text-anchor="middle" fill="#e6edf3" font-size="21">31</text>
 <text x="573.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">nov</text>
 </g>
-<rect class="bar" x="658" y="620.0" width="77" height="90.0" rx="3" fill="#26a641" style="animation-delay:7.45s"><title>2026-12: 369 contribuições</title></rect>
+<rect class="bar" x="658" y="620.0" width="77" height="90.0" rx="3" fill="#26a641" style="animation-delay:7.45s"><title>2026-12: 375 contribuições</title></rect>
 <g class="stage" style="animation-delay:7.45s">
-<text x="696.5" y="610.0" text-anchor="middle" fill="#e6edf3" font-size="21">369</text>
+<text x="696.5" y="610.0" text-anchor="middle" fill="#e6edf3" font-size="21">375</text>
 <text x="696.5" y="737" text-anchor="middle" fill="#aab3be" font-size="23">dez</text>
 </g>
-<g class="stage" style="animation-delay:8.15s"><text x="28" y="772" fill="#aab3be" font-size="18">21/12/2025–23/12/2026 · mês atual parcial</text></g>
+<g class="stage" style="animation-delay:8.15s"><text x="28" y="772" fill="#aab3be" font-size="18">21/12/2025–24/12/2026 · mês atual parcial</text></g>
 </svg>
